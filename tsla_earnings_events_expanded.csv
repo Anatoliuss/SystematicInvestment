@@ -1,0 +1,13 @@
+event_id,date,release_time_et,event_type
+1,2022-01-26,16:00,TSLA earnings (WRDS rdq)
+2,2022-04-20,16:00,TSLA earnings (WRDS rdq)
+3,2022-07-20,16:00,TSLA earnings (WRDS rdq)
+4,2022-10-19,16:00,TSLA earnings (WRDS rdq)
+5,2023-01-25,16:00,TSLA earnings (WRDS rdq)
+6,2023-04-19,16:00,TSLA earnings (WRDS rdq)
+7,2023-07-19,16:00,TSLA earnings (WRDS rdq)
+8,2023-10-18,16:00,TSLA earnings (WRDS rdq)
+9,2024-01-24,16:00,TSLA earnings (WRDS rdq)
+10,2024-04-23,16:00,TSLA earnings (WRDS rdq)
+11,2024-07-23,16:00,TSLA earnings (WRDS rdq)
+12,2024-10-23,16:00,TSLA earnings (WRDS rdq)

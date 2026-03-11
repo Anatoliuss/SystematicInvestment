@@ -1,0 +1,24 @@
+# Ignore everything by default
+*
+
+# Allow directories to be searched
+!*/
+
+# Allow scripts
+!*.py
+!*.sh
+
+# Allow required .csv (events)
+!*_events*.csv
+
+# Allow git and documentation
+!.gitignore
+!README.md
+!*.md
+!*.txt
+
+# Explicitly ignore common junk that might be whitelisted by patterns above
+__pycache__/
+*.pyc
+.env
+data_wrds/
